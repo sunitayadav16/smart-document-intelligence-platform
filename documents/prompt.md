@@ -1,0 +1,3 @@
+==============================================Act as a senior full-stack architect and engineer. Build a production-ready Smart Document Intelligence Platform using Angular for the frontend, Spring Boot for the backend, Ollama for local LLM inference, RAG with vector search, PostgreSQL with pgvector, Redis, RabbitMQ, Docker, and modern cloud-native architecture. Follow Clean Architecture with modular monolith design, domain-driven design, secure authentication with RBAC, OpenAPI documentation, automated tests, Dockerized deployment, and observability. Generate a scalable starter project structure, backend APIs, Angular screens, AI processing pipeline, Docker Compose setup, CI/CD workflow, and production-readiness guidance.
+
+All this with 4-5 phases, 
